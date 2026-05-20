@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+results/
+outputs/*_points.csv
+outputs/*_features.json
+outputs/*_preview.png
+!outputs/table0_preview.png
