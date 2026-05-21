@@ -25,7 +25,7 @@ def main() -> None:
 
     write_points_csv(result.points, points_csv)
     features_json.write_text(json.dumps(result.features, indent=2, ensure_ascii=False), encoding="utf-8")
-    plot_loop_summary(result.points, preview_png, title=f"PFM loop summary: {args.input_csv.name}")
+    plot_loop_summary(result.points, preview_png, title=f"PFM loop summary: {args.input_csv.name}", features=result.features)
 
     print(f"points={points_csv}")
     print(f"features={features_json}")

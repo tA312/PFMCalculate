@@ -19,7 +19,7 @@ PFMCalculate is a small Python toolkit for processing Asylum Research PFM / DART
   - `QFac`
   - `Freq0`
 - Uses Igor-calculated `Ampd/Phasd/QFac/Freq0` columns directly when they already exist.
-- Exports processed loop points, scalar features, and a preview plot.
+- Exports processed loop points, scalar features, and a six-panel preview plot with feature summary.
 
 ### Repository Layout
 
@@ -65,7 +65,7 @@ PFMCalculate 是一个用于处理 Asylum Research PFM / DART-SSPFM 电滞回线
   - `QFac`
   - `Freq0`
 - 如果 CSV 中已经包含 Igor 计算出的 `Ampd/Phasd/QFac/Freq0`，会优先直接使用这些列。
-- 输出处理后的回线点、标量特征和结果预览图。
+- 输出处理后的回线点、标量特征，以及包含特征摘要的六联图结果预览。
 
 ### 目录结构
 
